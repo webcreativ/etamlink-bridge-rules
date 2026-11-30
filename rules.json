@@ -1,0 +1,18 @@
+{
+  "schema_version": "2.0",
+  "active_encoder_version": "v1",
+  "fallback_encoder_version": "v2",
+  "rules": [
+    {
+      "version": "v1",
+      "decode_mode": "readable",
+      "prefix": "Olvasnivaló:"
+    },
+    {
+      "version": "v2",
+      "decode_mode": "base64url_xor",
+      "prefix": "Hivatkozás #202-B:",
+      "xor_key": "beta9981"
+    }
+  ]
+}
